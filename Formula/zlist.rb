@@ -6,25 +6,25 @@ class Zlist < Formula
   # Use the prebuilt release archive matching the user's platform.
   on_macos do
     on_arm do
-      url "https://github.com/here-Leslie-Lau/zlist/releases/download/v0.1.25/zl-aarch64-macos-none.tar.gz"
-      sha256 "543f17f6d848a6778f77c87e816e9b5452bf2cc556d10bc2764b52e8b7f02a59"
+      url "https://github.com/here-Leslie-Lau/zlist/releases/download/v0.1.26/zl-aarch64-macos-none.tar.gz"
+      sha256 "cd3a6c59a62eb70ada6a7c5404109d21ee1ea9e639f44ff4de36be3964224a22"
     end
 
     on_intel do
-      url "https://github.com/here-Leslie-Lau/zlist/releases/download/v0.1.25/zl-x86_64-macos-none.tar.gz"
-      sha256 "622f0194ba72ab18629c6c3f2e3be028959c8102dde1bcc0364321a20856f0c5"
+      url "https://github.com/here-Leslie-Lau/zlist/releases/download/v0.1.26/zl-x86_64-macos-none.tar.gz"
+      sha256 "7753e96e446d719b3011e425e22d10d93ea3c07b21eda48c632a731946219058"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/here-Leslie-Lau/zlist/releases/download/v0.1.25/zl-aarch64-linux-gnu.tar.gz"
-      sha256 "c751c03ae58d5ded4a619eaed05d1b295eb0afc6cb168ea4f977a4bb58980a10"
+      url "https://github.com/here-Leslie-Lau/zlist/releases/download/v0.1.26/zl-aarch64-linux-gnu.tar.gz"
+      sha256 "b728f8ac0d7cabe958c0a8272a69e5bcd78e5c9c34625cbbcaffc3ced3f3414c"
     end
 
     on_intel do
-      url "https://github.com/here-Leslie-Lau/zlist/releases/download/v0.1.25/zl-x86_64-linux-gnu.tar.gz"
-      sha256 "efb1b55cf163d859376a5364366671bd7ac717c5422d7f5ef5cb2271a1dda988"
+      url "https://github.com/here-Leslie-Lau/zlist/releases/download/v0.1.26/zl-x86_64-linux-gnu.tar.gz"
+      sha256 "4982242ecf3b58a4727a87e21a9284a829972e239a46056ca5f720cf752ee6f8"
     end
   end
 
